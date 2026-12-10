@@ -163,7 +163,7 @@ const CONFIG = {
     const toggle = $("#navToggle");
     const menu = $("#navMenu");
     const header = $("#siteHeader");
-    const mq = window.matchMedia("(max-width: 1024px)");
+    const mq = window.matchMedia("(max-width: 1180px)");
 
     const setOpen = (open) => {
       toggle.setAttribute("aria-expanded", String(open));
